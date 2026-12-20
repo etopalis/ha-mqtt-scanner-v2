@@ -1,0 +1,7 @@
+.DS_Store
+*.bin
+build/
+__pycache__/
+*.pyc
+~$*
+!docs/install/*.bin
