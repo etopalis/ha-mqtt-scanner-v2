@@ -70,7 +70,7 @@ h2{break-before:auto}
 <tr><td>Έναν υπολογιστή με browser, στο <b>ίδιο δίκτυο</b> με το Home Assistant</td><td>Οποιοσδήποτε υπολογιστής του εργαστηρίου</td></tr>
 <tr><td>Τη <b>διεύθυνση</b> του Home Assistant. Μοιάζει με <code>http://192.168.1.50:8123</code></td><td>Τη δίνει ο υπεύθυνος του εργαστηρίου</td></tr>
 <tr><td><b>Όνομα χρήστη</b> και <b>κωδικό</b> για το Home Assistant</td><td>Τα δίνει ο υπεύθυνος του εργαστηρίου</td></tr>
-<tr><td>Τη διεύθυνση του έργου στο GitHub:<br><code>https://github.com/Gyuri1999/ha-mqtt-scanner</code></td><td>Είναι αυτή ακριβώς. Αν έχεις ανεβάσει το έργο σε δικό σου λογαριασμό, βάλε τη δική σου.</td></tr>
+<tr><td>Τη διεύθυνση του έργου στο GitHub:<br><code>https://github.com/etopalis/ha-mqtt-scanner-v2</code></td><td>Είναι αυτή ακριβώς. Αν έχεις ανεβάσει το έργο σε δικό σου λογαριασμό, βάλε τη δική σου.</td></tr>
 <tr><td>Τις δύο πλακέτες ESP32 <b>στο ρεύμα</b> (προαιρετικό, αλλά χωρίς αυτές δεν θα δεις μετρήσεις)</td><td>Πρώτα το Node A, μετά το Node B. Περίμενε μισό λεπτό.</td></tr>
 </table>
 
@@ -93,7 +93,7 @@ h2{break-before:auto}
 <p>Η λίστα είναι άδεια («You don't have any app repositories configured»). Σωστό, δεν έχουμε βάλει τίποτα ακόμα.</p><ol><li>Κάτω δεξιά κάνε κλικ στο μπλε κουμπί <span class="n">1</span> <b>+ Add</b>.</li></ol>
 <figure class="shot"><img src="../img/ha/06_repos.jpg" alt="Η άδεια λίστα και το κουμπί Add"><figcaption>Η άδεια λίστα και το κουμπί Add</figcaption></figure>
 <h2>Βήμα 7. Γράφω τη διεύθυνση του έργου</h2>
-<p>Ανοίγει ένα παραθυράκι «Add repository» με ένα κουτί που γράφει URL.</p><ol><li>Κάνε κλικ μέσα στο κουτί <span class="n">1</span> και γράψε <b>ακριβώς</b> αυτό, χωρίς κενά:<br><code>https://github.com/Gyuri1999/ha-mqtt-scanner</code></li><li>Κάνε κλικ στο μπλε κουμπί <span class="n">2</span> <b>Add</b>.</li><li>Περίμενε περίπου 10 δευτερόλεπτα. Το Home Assistant πηγαίνει στο GitHub και διαβάζει το έργο.</li></ol><div class='note'><b>Για να μη γράφεις:</b> μάρκαρε τη διεύθυνση με το ποντίκι, πάτα <b>Ctrl + C</b> (σε Mac: Cmd + C), κάνε κλικ στο κουτί URL και πάτα <b>Ctrl + V</b> (σε Mac: Cmd + V).</div>
+<p>Ανοίγει ένα παραθυράκι «Add repository» με ένα κουτί που γράφει URL.</p><ol><li>Κάνε κλικ μέσα στο κουτί <span class="n">1</span> και γράψε <b>ακριβώς</b> αυτό, χωρίς κενά:<br><code>https://github.com/etopalis/ha-mqtt-scanner-v2</code></li><li>Κάνε κλικ στο μπλε κουμπί <span class="n">2</span> <b>Add</b>.</li><li>Περίμενε περίπου 10 δευτερόλεπτα. Το Home Assistant πηγαίνει στο GitHub και διαβάζει το έργο.</li></ol><div class='note'><b>Για να μη γράφεις:</b> μάρκαρε τη διεύθυνση με το ποντίκι, πάτα <b>Ctrl + C</b> (σε Mac: Cmd + C), κάνε κλικ στο κουτί URL και πάτα <b>Ctrl + V</b> (σε Mac: Cmd + V).</div>
 <figure class="shot"><img src="../img/ha/08_url.jpg" alt="Η διεύθυνση γραμμένη στο κουτί URL"><figcaption>Η διεύθυνση γραμμένη στο κουτί URL</figcaption></figure>
 <h2>Βήμα 8. Βλέπω ότι μπήκε</h2>
 <p>Το παραθυράκι κλείνει και στη λίστα εμφανίζεται μια γραμμή <span class="n">1</span> <b>Thesis apps</b> με τη διεύθυνση που έγραψες. Αυτό σημαίνει ότι το Home Assistant βρήκε το έργο.</p><ol><li>Κάνε κλικ στο <b>βελάκι ←</b> <span class="n">2</span> πάνω αριστερά για να γυρίσεις στο κατάστημα.</li></ol><p class='cap'>Αν αντί για τη γραμμή βγει κόκκινο μήνυμα λάθους, η διεύθυνση έχει λάθος γράμμα. Πάτα ξανά + Add και γράψ' τη προσεκτικά.</p>
@@ -144,7 +144,7 @@ h2{break-before:auto}
 <tr><td>Ο browser γράφει «Δεν είναι δυνατή η πρόσβαση» αντί για τη σελίδα σύνδεσης</td><td>Η διεύθυνση είναι λάθος ή ο υπολογιστής δεν είναι στο ίδιο δίκτυο. Έλεγξε ότι τελειώνει σε <code>:8123</code> και ότι αρχίζει με <code>http://</code> (όχι https).</td></tr>
 <tr><td>«Invalid username or password»</td><td>Λάθος όνομα ή κωδικός. Πρόσεξε κεφαλαία/μικρά και αν το πληκτρολόγιο είναι στα ελληνικά.</td></tr>
 <tr><td>Δεν υπάρχει «Apps» στο Settings</td><td>Σε παλιότερη έκδοση λέγεται <b>Add-ons</b>. Αν δεν υπάρχει ούτε αυτό, το Home Assistant είναι εγκατεστημένο με τρόπο που δεν δέχεται εφαρμογές (Container ή Core). Ρώτα τον υπεύθυνο.</td></tr>
-<tr><td>Κόκκινο μήνυμα όταν πατάς Add στο βήμα 7</td><td>Λάθος στη διεύθυνση. Πρέπει να είναι ακριβώς <code>https://github.com/Gyuri1999/ha-mqtt-scanner</code>, χωρίς κενό στο τέλος. Επίσης το έργο στο GitHub πρέπει να είναι <b>Public</b>.</td></tr>
+<tr><td>Κόκκινο μήνυμα όταν πατάς Add στο βήμα 7</td><td>Λάθος στη διεύθυνση. Πρέπει να είναι ακριβώς <code>https://github.com/etopalis/ha-mqtt-scanner-v2</code>, χωρίς κενό στο τέλος. Επίσης το έργο στο GitHub πρέπει να είναι <b>Public</b>.</td></tr>
 <tr><td>Η αναζήτηση δεν βρίσκει «MQTT Scanner»</td><td>Τρεις τελείες → <b>Check for updates</b>, περίμενε 10 δευτερόλεπτα, ξαναψάξε. Αν πάλι όχι, ξαναφόρτωσε τη σελίδα (πλήκτρο <b>F5</b>).</td></tr>
 <tr><td>Το κυκλάκι στο Install γυρίζει πάνω από 10 λεπτά</td><td>Ξαναφόρτωσε τη σελίδα (F5) και δες αν η εφαρμογή εμφανίζεται εγκατεστημένη. Αν όχι, πάτα ξανά Install.</td></tr>
 <tr><td>Πατάω Start και ξαναγίνεται Stopped</td><td>Άνοιξε το <b>Log</b>. Αν γράφει κάτι για «mqtt» ή «services», λείπει ή δεν τρέχει ο Mosquitto broker (δες παρακάτω).</td></tr>
